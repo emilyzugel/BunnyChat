@@ -1,6 +1,6 @@
 # BunnyChat
 
-![BunnyChat Logo](./src/assets/bunnychat-textlogo.svg)
+![BunnyChat Logo](./client/src/assets/bunnychat-textlogo.svg)
 
 A modern real-time chat application built with React frontend and Node.js backend.
 
